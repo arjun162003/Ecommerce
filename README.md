@@ -1,14 +1,8 @@
-# Python Full Stack - COAPPS
+# Python Full Stack 
 
 # Project Details
 - PROJECT TITLE      : Retail E-commerce
 - BRAND NAME         : MultiZone
-
-# Team Members
-- TEAM LEAD          : MIDHUN V S         
-- TEAM MEMBER 1      : DHINESH M
-- TEAM MEMBER 2      : KAPIL A 
-- TEAM MEMBER 3      : KARUPPASAMY R
 
 # To Run
 1. cd ecommerce
